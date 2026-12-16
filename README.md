@@ -1,42 +1,50 @@
-# Manual Executivo - A Tirania Constitucional
+# A Tirania Constitucional — Portal Unificado
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23322506.svg)](https://doi.org/10.5281/zenodo.23322506)
+Site oficial: https://erigutembergmeneses-jpg.github.io/tirania-constitucional-manual-/
 
-##  Sobre
+## Arquivos principais
 
-Vitrine interativa da obra **"A Tirania Constitucional: Como a Legalidade Pode Enfraquecer a Democracia"** de Erigutemberg Meneses.
+- `index.html` — portal principal da obra.
+- `mensagem-autor.mp3` — áudio da Mensagem do Autor (já existente na raiz).
+- `Manual-Executivo-Tirania-Constitucional.pdf` — PDF do manual executivo (já existente na raiz).
+- `materiais/index.html` — índice dos materiais metodológicos.
+- `materiais/01-manual-metodologico/` ... `07-documentacao-complementar/` — pastas com os materiais.
+- `.nojekyll` — evita processamento Jekyll.
 
-Este repositório contém o manual executivo com conceitos, ferramentas e propostas para preservação institucional, além de materiais complementares para download.
+## Migração dos arquivos do site `tirania-constitucional-ipi-saped`
 
-##  Objetivos
+Copie o conteúdo das pastas abaixo do repositório `tirania-constitucional-ipi-saped` para as pastas correspondentes em `materiais/` deste repositório:
 
-- **Divulgar** contribuições teóricas e metodológicas da obra
-- **Preservar** arquivos complementares em repositórios de acesso aberto
-- **Permitir** download por pesquisadores, jornalistas e instituições
+- `01-manual-metodologico` → `materiais/01-manual-metodologico/`
+- `02-matriz-codificacao` → `materiais/02-matriz-codificacao/`
+- `03-scripts-calculo` → `materiais/03-scripts-calculo/`
+- `04-protocolo-delphi` → `materiais/04-protocolo-delphi/`
+- `05-fichas-e-formularios` → `materiais/05-fichas-e-formularios/`
+- `06-arquitetura-api` → `materiais/06-arquitetura-api/`
+- `07-documentacao-complementar` → `materiais/07-documentacao-complementar/`
 
-## 📥 Downloads
+Preserve os `index.html` gerados neste repositório (eles são a porta de entrada estilizada de cada pasta). Se houver conflito de nome, mantenha os `index.html` deste portal e copie os demais arquivos (PDFs, planilhas, scripts, Markdowns, imagens).
 
-### Pacote 1 - Manual Metodológico IPI
-- Texto integral do Capítulo 9 (PDF)
-- Manual de codificação preliminar
-- Scripts R/Python para cálculo do IPI
-- Dicionário de variáveis
-- Memória de cálculo
+## Publicação
 
-### Pacote 2 - SAPED e Observatório
-- Descrição operacional do SAPED
-- Formulários de registro padronizado
-- Proposta de arquitetura da API pública
+1. Enviar os arquivos para a branch `main`.
+2. Em Settings > Pages, confirmar:
+   - Source: **Deploy from a branch**
+   - Branch: **main**
+   - Folder: **/ (root)**
+3. Aguardar a publicação.
+4. Testar:
+   - https://erigutembergmeneses-jpg.github.io/tirania-constitucional-manual-/
+   - https://erigutembergmeneses-jpg.github.io/tirania-constitucional-manual-/materiais/
+   - Cada um dos 7 cartões.
 
-[Ver todos os pacotes](downloads/)
+## Ajuste no PDF do livro (redução de QR Codes)
 
-## 🔧 Ferramentas
+Para que o texto não fique pausado por muitos QR Codes:
 
-### Índice de Preservação Institucional (IPI)
-Fórmula: `IPI = 0,25D1 + 0,20D2 + 0,20D3 + 0,20D4 + 0,15D5`
+1. Mantenha apenas **um QR Code principal**, apontando para:
+   `https://erigutembergmeneses-jpg.github.io/tirania-constitucional-manual-/`
+2. Substitua os QR Codes 02 e 03 por **links textuais** na nota de preservação digital.
+3. Nos Capítulos 9 e 10, inserir nota única:
 
-### Sistema de Alerta Precoce (SAPED)
-Quatro níveis de alerta: Verde, Amarelo, Laranja, Vermelho
-
-## 📖 Como Citar
+   > “Todos os materiais metodológicos, scripts, formulários e documentos complementares mencionados neste capítulo estão reunidos no menu **Materiais** do portal oficial da obra: https://erigutembergmeneses-jpg.github.io/tirania-constitucional-manual-/materiais/”
