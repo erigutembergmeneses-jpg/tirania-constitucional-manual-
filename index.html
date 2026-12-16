@@ -4,10 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A Tirania Constitucional | Erigutemberg Meneses</title>
-  <meta name="description" content="A Tirania Constitucional: como a legalidade pode enfraquecer a democracia e o papel do novo institucionalismo na preservação da liberdade. Portal unificado com materiais metodológicos (IPI e SAPED).">
+  <meta name="description" content="A Tirania Constitucional: como a legalidade pode enfraquecer a democracia e o papel do novo institucionalismo na preservação da liberdade.">
   <meta name="author" content="Erigutemberg Meneses">
 
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -28,11 +27,7 @@
       }
     };
   </script>
-
-  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -41,13 +36,8 @@
     body { font-family: 'Inter', system-ui, sans-serif; }
     .font-serif-title { font-family: 'Playfair Display', Georgia, serif; }
     .hero-arc {
-      position: absolute;
-      left: 50%;
-      bottom: -62%;
-      width: 135vw;
-      height: 120vh;
-      transform: translateX(-50%);
-      border-radius: 50% 50% 0 0;
+      position: absolute; left: 50%; bottom: -62%; width: 135vw; height: 120vh;
+      transform: translateX(-50%); border-radius: 50% 50% 0 0;
       background: radial-gradient(circle at 50% 35%, #355780 0%, #26456b 45%, #1b3252 75%);
       pointer-events: none;
     }
@@ -55,7 +45,6 @@
 </head>
 <body class="bg-white text-slate-800 antialiased">
 
-  <!-- Cabeçalho -->
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
       <a href="./" class="font-serif-title text-xl font-bold text-primary">A Tirania Constitucional</a>
@@ -70,23 +59,18 @@
     </div>
   </header>
 
-  <!-- Hero -->
   <section class="relative overflow-hidden bg-primary text-white text-center px-4 pt-16 pb-20 min-h-[540px] flex items-center justify-center">
     <div class="hero-arc"></div>
-
     <div class="relative z-10 max-w-3xl mx-auto">
       <span class="inline-block px-4 py-1.5 rounded-full border border-accent/50 bg-black/20 text-accentLight text-[11px] tracking-[0.14em] uppercase mb-5">
         Obra de Referência · Direito Constitucional · 2026
       </span>
-
       <h1 class="font-serif-title text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-4">
         A Tirania <span class="text-accent">Constitucional</span>
       </h1>
-
       <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-3">
         Como a legalidade pode enfraquecer a democracia e o papel do novo institucionalismo na preservação da liberdade.
       </p>
-
       <p class="text-accent text-sm font-medium mb-8">Erigutemberg Meneses</p>
 
       <!-- Audio Player -->
@@ -101,36 +85,26 @@
         </audio>
       </div>
 
-      <!-- Botões principais -->
       <div class="flex flex-wrap items-center justify-center gap-3 mb-5">
-        <a href="#a-obra" class="px-6 py-3 rounded-lg bg-accent hover:bg-accentLight text-slate-900 font-semibold text-sm transition shadow-lg">
-          Conheça a Obra
-        </a>
-        <a href="#modelo-teorico" class="px-6 py-3 rounded-lg border border-white/40 hover:bg-white/10 text-white text-sm transition">
-          Explore o Modelo
-        </a>
+        <a href="#a-obra" class="px-6 py-3 rounded-lg bg-accent hover:bg-accentLight text-slate-900 font-semibold text-sm transition shadow-lg">Conheça a Obra</a>
+        <a href="#modelo-teorico" class="px-6 py-3 rounded-lg border border-white/40 hover:bg-white/10 text-white text-sm transition">Explore o Modelo</a>
       </div>
 
-      <!-- FASE 1: Botões de Download e Citação -->
       <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-        <!-- Link direto para download do PDF -->
         <a href="Manual-Executivo-Tirania-Constitucional.pdf" download="Manual-Executivo-Tirania-Constitucional.pdf" class="flex items-center gap-2 px-6 py-3 bg-white text-primary font-semibold rounded-lg transition-all shadow-lg hover:shadow-xl border-2 border-white hover:bg-slate-50">
           <i class="fas fa-file-pdf text-red-500 text-xl"></i>
           <span>Baixar Manual Executivo (PDF)</span>
         </a>
         <button onclick="mostrarCitacao('abnt')" class="flex items-center gap-2 px-5 py-3 bg-white/10 border border-white/25 hover:bg-white/20 text-white text-sm font-medium rounded-lg transition">
-          <i class="fas fa-quote-left"></i>
-          <span>Citar ABNT</span>
+          <i class="fas fa-quote-left"></i><span>Citar ABNT</span>
         </button>
         <button onclick="mostrarCitacao('apa')" class="flex items-center gap-2 px-5 py-3 bg-white/10 border border-white/25 hover:bg-white/20 text-white text-sm font-medium rounded-lg transition">
-          <i class="fas fa-quote-left"></i>
-          <span>Citar APA</span>
+          <i class="fas fa-quote-left"></i><span>Citar APA</span>
         </button>
       </div>
     </div>
   </section>
 
-  <!-- A Obra -->
   <section id="a-obra" class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-4">
       <p class="text-accent font-semibold text-xs tracking-widest uppercase mb-2">Sobre a obra</p>
@@ -144,12 +118,10 @@
     </div>
   </section>
 
-  <!-- Modelo Teórico -->
   <section id="modelo-teorico" class="py-16 bg-slate-50 border-y border-slate-200">
     <div class="max-w-5xl mx-auto px-4">
       <p class="text-accent font-semibold text-xs tracking-widest uppercase mb-2">Modelo teórico</p>
       <h2 class="font-serif-title text-3xl text-primary mb-6">Legitimidade, Fidúcia e Não-Dominação</h2>
-
       <div class="grid md:grid-cols-3 gap-5">
         <div class="bg-white border border-slate-200 rounded-xl p-5">
           <h3 class="font-semibold text-primary mb-2">Origem e Exercício</h3>
@@ -167,47 +139,37 @@
     </div>
   </section>
 
-  <!-- Ferramentas -->
   <section id="ferramentas" class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-4">
       <p class="text-accent font-semibold text-xs tracking-widest uppercase mb-2">Ferramentas analíticas</p>
       <h2 class="font-serif-title text-3xl text-primary mb-6">IPI e SAPED</h2>
-
       <div class="bg-slate-50 border border-slate-200 rounded-xl p-6 mb-4">
         <h3 class="font-semibold text-primary mb-2">Índice de Preservação Institucional (IPI)</h3>
         <p class="text-slate-600 text-sm mb-3">
           Organizado em cinco dimensões — independência judicial, integridade eleitoral, autonomia legislativa, liberdade de informação e pluralismo, e vitalidade da sociedade civil — com pesos definidos como hipóteses de trabalho.
         </p>
-        <div class="inline-block bg-white border border-slate-200 rounded px-3 py-1.5 font-mono text-sm text-primary mb-3">
-          IPI = Σ (wᵢ × Dᵢ) × 100
-        </div>
-        <p class="text-slate-600 text-sm">
-          Especificação completa no <a href="materiais/01-manual-metodologico/" class="text-blue-700 underline">Manual Metodológico</a>.
-        </p>
+        <div class="inline-block bg-white border border-slate-200 rounded px-3 py-1.5 font-mono text-sm text-primary mb-3">IPI = Σ (wᵢ × Dᵢ) × 100</div>
+        <p class="text-slate-600 text-sm">Especificação completa no <a href="materiais/01-manual-metodologico/" class="text-blue-700 underline">Manual Metodológico</a>.</p>
       </div>
-
       <div class="bg-slate-50 border border-slate-200 rounded-xl p-6">
         <h3 class="font-semibold text-primary mb-2">Sistema de Alerta Precoce (SAPED)</h3>
         <p class="text-slate-600 text-sm">
           Articula indicadores do IPI a protocolos de resposta institucional para identificar sinais de erosão antes da ruptura. A arquitetura está detalhada nos <a href="materiais/" class="text-blue-700 underline">Materiais Metodológicos</a>.
         </p>
       </div>
-
       <p class="mt-4 text-xs text-slate-500 bg-slate-100 border-l-4 border-accent p-3 rounded">
         Nota metodológica: o IPI e o SAPED são apresentados como simulações ou aplicações ilustrativas, não como instrumentos validados definitivamente.
       </p>
     </div>
   </section>
 
-  <!-- Materiais Metodológicos (Portal Unificado) -->
   <section id="materiais" class="py-16 bg-slate-50 border-y border-slate-200">
     <div class="max-w-5xl mx-auto px-4">
       <p class="text-accent font-semibold text-xs tracking-widest uppercase mb-2">Portal unificado</p>
       <h2 class="font-serif-title text-3xl text-primary mb-3">Materiais Metodológicos</h2>
       <p class="text-slate-600 mb-6 max-w-3xl">
-        Todo o ecossistema operacional da obra está reunido aqui. Navegue pelos sete blocos abaixo — os arquivos-fonte, planilhas, scripts e formulários ficam disponíveis em cada página.
+        Todo o ecossistema operacional da obra está reunido aqui. Navegue pelos sete blocos abaixo.
       </p>
-
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <a href="materiais/01-manual-metodologico/" class="block bg-white border border-slate-200 rounded-xl p-5 hover:border-accent hover:-translate-y-0.5 transition">
           <span class="text-xs font-bold text-accent tracking-widest">01</span>
@@ -245,21 +207,18 @@
           <p class="text-sm text-slate-600">Glossário, notas e referências de apoio.</p>
         </a>
       </div>
-
       <div class="mt-8 text-center">
-        <a href="materiais/" class="inline-block px-5 py-3 rounded-lg bg-accent hover:bg-accentLight text-slate-900 font-semibold text-sm transition">
-          Abrir índice completo de Materiais
-        </a>
+        <a href="materiais/" class="inline-block px-5 py-3 rounded-lg bg-accent hover:bg-accentLight text-slate-900 font-semibold text-sm transition">Abrir índice completo de Materiais</a>
       </div>
     </div>
   </section>
 
-  <!-- Biblioteca / Preservação -->
   <section id="biblioteca" class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-4">
       <p class="text-accent font-semibold text-xs tracking-widest uppercase mb-2">Biblioteca e preservação digital</p>
       <h2 class="font-serif-title text-3xl text-primary mb-5">Referências e registros</h2>
       <ul class="space-y-2 text-sm text-slate-600 list-disc pl-5">
+        <li><strong>Apêndice B:</strong> <a href="apendice-b.html" class="text-blue-700 underline">apendice-b.html</a></li>
         <li><strong>Registro acadêmico com DOI:</strong> <a href="https://doi.org/10.5281/zenodo.23648281" target="_blank" rel="noopener" class="text-blue-700 underline">doi.org/10.5281/zenodo.23648281</a></li>
         <li><strong>Vitrine interativa:</strong> <a href="https://erigutembergmeneses-jpg.github.io/caps9-tirania-constitucional/" target="_blank" rel="noopener" class="text-blue-700 underline">caps9-tirania-constitucional</a></li>
         <li><strong>Snapshot histórico:</strong> <a href="https://web.archive.org/web/20261025181742/https://erigutembergmeneses-jpg.github.io/tirania-constitucional-manual-/" target="_blank" rel="noopener" class="text-blue-700 underline">Wayback Machine</a></li>
@@ -267,7 +226,6 @@
     </div>
   </section>
 
-  <!-- Sobre o Autor -->
   <section id="sobre-autor" class="py-16 bg-slate-50 border-t border-slate-200">
     <div class="max-w-4xl mx-auto px-4">
       <p class="text-accent font-semibold text-xs tracking-widest uppercase mb-2">Autor</p>
@@ -278,7 +236,6 @@
     </div>
   </section>
 
-  <!-- Rodapé -->
   <footer class="bg-white border-t border-slate-200 py-8 text-center text-sm text-slate-500">
     <div class="max-w-4xl mx-auto px-4">
       <p>© 2026 Erigutemberg Meneses. Todos os direitos reservados.</p>
@@ -290,7 +247,6 @@
     </div>
   </footer>
 
-  <!-- Modal de citação -->
   <div id="citation-modal" class="fixed inset-0 z-50 bg-black/60 hidden items-center justify-center p-4">
     <div class="bg-white rounded-xl max-w-lg w-full p-6 shadow-xl">
       <h3 class="font-serif-title text-xl text-primary mb-3" id="citation-title">Citação</h3>
@@ -317,9 +273,7 @@
     }
     function copiarCitacao() {
       var texto = document.getElementById('citation-text').textContent;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(texto);
-      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto);
     }
   </script>
 </body>
